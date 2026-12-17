@@ -1,6 +1,6 @@
 module github.com/DavidHoenisch/remotr
 
-go 1.26.10
+go 1.26.12
 
 require (
 	github.com/DavidHoenisch/go-sysinfo v0.2.1-0.20260703172008-d5184d28cb8b
@@ -18,8 +18,8 @@ require (
 	github.com/jackc/pgx/v5 v5.11.0
 	github.com/sahilm/fuzzy v0.1.3
 	github.com/urfave/cli/v3 v3.14.0
-	golang.org/x/crypto v0.58.0
-	golang.org/x/sys v0.49.0
+	golang.org/x/crypto v0.61.0
+	golang.org/x/sys v0.51.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
@@ -73,6 +73,6 @@ require (
 	github.com/rogpeppe/go-internal v1.15.0 // indirect
 	github.com/spf13/pflag v1.0.7 // indirect
 	github.com/xo/terminfo v0.0.0-20220910002029-abceb7e1c41e // indirect
-	golang.org/x/sync v0.24.0 // indirect
-	golang.org/x/text v0.43.0 // indirect
+	golang.org/x/sync v0.25.0 // indirect
+	golang.org/x/text v0.45.0 // indirect
 )
